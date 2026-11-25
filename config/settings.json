@@ -1,0 +1,11 @@
+﻿{
+  "default_country_code": null,
+  "max_recipients_per_batch": 50,
+  "delay_between_messages_seconds": { "min": 45, "max": 90 },
+  "chat_load_timeout_seconds": 60,
+  "send_confirm_timeout_seconds": 45,
+  "on_saved_name_mismatch": "skip",
+  "skip_if_already_in_chat": true,
+  "activate_whatsapp_tab": true,
+  "whatsapp_url": "https://web.whatsapp.com"
+}
